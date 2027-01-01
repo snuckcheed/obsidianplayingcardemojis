@@ -1,0 +1,9 @@
+{
+  "id": "card-emojis",
+  "name": "Card Emojis",
+  "version": "1.4.0",
+  "minAppVersion": "1.0.0",
+  "description": "Type codes like :As: or :5h: to show little playing cards.",
+  "author": "Chuck Sneed",
+  "isDesktopOnly": false
+}
